@@ -10,12 +10,18 @@
     - storage capacity
     - current amount
     - amount generated per tick
-- buildings
-    - obelisks tap sources to generate magic/tick
-        - provided to area around obelisk for casting
-            (must be in range to use that throughput cap)
-    - decanters convert generated magic/tick to storage
-    - sumps store magic and have a maximum capacity
+
+##Buildings
+- obelisk
+    - taps sources to generate magic/tick
+    - provided to area around obelisk for casting
+        (must be in range to use that throughput cap)
+- decanter
+    - converts generated magic/tick to storage
+- sump
+    - stores magic and have a maximum capacity
+- wall
+    - blocks movement
 
 ##Enemies
 - what role do enemies play?
