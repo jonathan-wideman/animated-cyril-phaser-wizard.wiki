@@ -3,6 +3,7 @@
 ##Goal
 - cast one super spell to save the world
     - need lots of power to cast it; both stored and throughput
+- $$
 
 ##Magic
 - three factors to manage
