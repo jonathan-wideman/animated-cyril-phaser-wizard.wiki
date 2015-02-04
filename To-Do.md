@@ -7,3 +7,5 @@
     * plan how to get buildability and cost info from the individual Building classes
 
 * Make a way to demolish buildings
+
+* Player/Building, Enemy/Building collision
