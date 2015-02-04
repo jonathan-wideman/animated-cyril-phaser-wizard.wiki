@@ -9,3 +9,5 @@
 * Make a way to demolish buildings
 
 * Player/Building, Enemy/Building collision
+
+* sort 'object' depth by y value; where objects are any sprite that should appear to be on or above the ground
